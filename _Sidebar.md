@@ -27,3 +27,5 @@
 [• Diagrama de Seqüência – Inserir dinheiro](https://github.com/Kawexds/ticketMachine/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Inserir-dinheiro)
 
 [• Diagrama de Seqüência – Solicitar bilhete](https://github.com/Kawexds/ticketMachine/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Solicitar-bilhete)
+
+[• Diagrama de Seqüência – Solicitar troco](https://github.com/Kawexds/ticketMachine/wiki/Diagrama-de-Seq%C3%BC%C3%AAncia-%E2%80%93-Solicitar-troco)
