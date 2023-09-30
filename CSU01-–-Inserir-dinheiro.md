@@ -10,3 +10,7 @@
 | Pós-condição | O valor inserido é adicionado ao saldo total disponível. |
 | Pontos de Inclusão | N/D |
 | Pontos de Extensão | N/D |
+
+| Fluxo Principal |
+| --- |
+| Teste |
