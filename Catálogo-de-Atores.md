@@ -1,4 +1,4 @@
 
-| Ator || Descrição |
-| --- || --- |
-| Cliente || Usuário da máquina de vender bilhetes |
+| Ator | Descrição |
+| --- | --- |
+| Cliente | Usuário da máquina de vender bilhetes |
