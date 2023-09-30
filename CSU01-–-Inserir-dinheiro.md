@@ -11,6 +11,6 @@
 | Pontos de Inclusão | N/D |
 | Pontos de Extensão | N/D |
 
-| Fluxo Principal |
+| Fluxo Principal | --- |
 | --- | --- |
 | Ações do Ator | Ações do Sistema |
