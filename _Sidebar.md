@@ -1,3 +1,5 @@
 # Ticket Machine - Menu
 
 [*Engenharia de requisitos](https://github.com/Kawexds/ticketMachine/wiki/Engenharia-de-Requisitos)
+
+[Catálogo de Atores](https://github.com/Kawexds/ticketMachine/wiki/Cat%C3%A1logo-de-Atores)
