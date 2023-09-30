@@ -9,6 +9,7 @@
 ## Especificações de Casos de Uso
 
 [• CSU01 – Inserir dinheiro](https://github.com/Kawexds/ticketMachine/wiki/CSU01-%E2%80%93-Inserir-dinheiro)
+
 [• CSU02 – Solicitar bilhete](https://github.com/Kawexds/ticketMachine/wiki/CSU02-%E2%80%93-Solicitar-bilhete)
 
 
