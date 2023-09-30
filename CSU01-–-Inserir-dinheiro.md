@@ -12,5 +12,5 @@
 | Pontos de Extensão | N/D |
 
 | Fluxo Principal |
-| --- |
+| --- | --- |
 | Ações do Ator | Ações do Sistema |
