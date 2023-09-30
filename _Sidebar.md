@@ -16,7 +16,7 @@
 
 ## Protótipos
 
-[]()
+[• Tela Principal](https://github.com/Kawexds/ticketMachine/wiki/Prot%C3%B3tipos)
 
 
 
