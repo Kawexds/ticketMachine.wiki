@@ -12,6 +12,8 @@
 
 [• CSU02 – Solicitar bilhete](https://github.com/Kawexds/ticketMachine/wiki/CSU02-%E2%80%93-Solicitar-bilhete)
 
+[• CSU03 – Solicitar troco](https://github.com/Kawexds/ticketMachine/wiki/CSU03-%E2%80%93-Solicitar-troco)
+
 
 
 
