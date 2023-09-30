@@ -14,7 +14,7 @@
 
 [• CSU03 – Solicitar troco](https://github.com/Kawexds/ticketMachine/wiki/CSU03-%E2%80%93-Solicitar-troco)
 
-## Protótipos
+## Protótipos - Deve ser removido conforme informado no Issue
 
 [• Tela Principal](https://github.com/Kawexds/ticketMachine/wiki/Prot%C3%B3tipos)
 
