@@ -11,7 +11,7 @@
 | Pontos de Inclusão | N/D |
 | Pontos de Extensão | N/D |
 
-Fluxo Principal
+### Fluxo Principal
 
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
@@ -22,7 +22,7 @@ Fluxo Principal
 | | 5. O Sistema informa que a nota de papelmoeda foi aceita. |
 | | 6. O sistema informa o saldo atual. Caso de Uso é encerrado. |
 
-Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.
+### Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
 | | 1. O Sistema devolve a nota de papelmoeda. |
