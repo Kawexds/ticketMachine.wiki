@@ -23,3 +23,5 @@
 [• Diagrama de Classes Principal](https://github.com/Kawexds/ticketMachine/wiki/Diagrama-de-Classes-Principal)
 
 [• Diagrama de Classes de interação](https://github.com/Kawexds/ticketMachine/wiki/Diagrama-de-Classes-de-intera%C3%A7%C3%A3o)
+
+[• Diagrama de Seqüência – Inserir dinheiro]
