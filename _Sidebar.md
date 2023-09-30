@@ -20,5 +20,5 @@
 
 ## Projeto Orientado à Objetos
 
-
+[• Diagrama de Classes Principal](https://github.com/Kawexds/ticketMachine/wiki/Diagrama-de-Classes-Principal)
 
